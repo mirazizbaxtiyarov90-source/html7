@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <style>
+        .oyna {
+            width: 300px;
+            height: 70px;
+            background-color: black;
+            margin-left: 100px;
+        }
+
+        .kVaO {
+            border-top-left-radius: 100px;
+            border-top-right-radius: 100px;
+        }
+
+        .kuzov {
+            width: 500px;
+            height: 120px;
+            background-color: black;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+        }
+
+        .balon1 {
+            margin-left: 50px;
+            margin-top: -50px;
+        }
+
+        .balon1:hover {
+            transform: rotate(3600deg);
+        }
+
+        .balon2 {
+            margin-top: -120px;
+            margin-left: 330px;
+        }
+
+        .balon {
+            width: 100px;
+            height: 100px;
+            background-image: linear-gradient(black, white);
+            border-radius: 100px;
+            border: 10px solid white;
+            transition: 2s;
+        }
+
+        .balon2:hover {
+            transform: rotate(3600deg);
+        }
+
+        .box:active {
+            margin-left: 1000px;
+        }
+
+        .box {
+            transition: 5s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="oyna kVaO"></div>
+        <div class="kuzov kVaO"></div>
+        <div class="balon1 balon"></div>
+        <div class="balon2 balon"></div>
+    </div>
+
+</body>
+
+</html>
